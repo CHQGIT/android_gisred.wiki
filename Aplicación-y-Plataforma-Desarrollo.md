@@ -1,0 +1,47 @@
+# GISRED Android
+## Plataforma de desarrollo
+***
+
+_En ésta sección se listan las versiones y las librerías usadas en la plataforma de desarrollo que se utilizaron para la creación y codificación del proyecto._
+
++ __Android Studio__
+  - version: 2.2.1
+  - sdk version: 24
+  - tools version: 24.0.3
+  
++ __Package Information__
+  - package name: cl.gisred.android
+  - minimun sdk: 18
+  - version code: 24
+  - version name: 1.2.0
+
++ __Libraries and Dependencies__
+  - com.android.support:appcompat-v7:24.2.1
+  - com.android.support:cardview-v7:24.2.1
+  - com.android.support:design:24.2.1
+  - com.esri.arcgis.android:arcgis-android:10.2.8-1
+  - com.android.support:support-v4:24.2.1
+  - com.getbase:floatingactionbutton:1.10.1
+  - /libs/customviews.jar
+  - https://esri.bintray.com/arcgis
+  
+## Aplicación GISRED
+***
+
+_En ésta sección se listan los permisos necesarios para ejecución en android, y se describen los módulos disponibles en el aplicativo._
+
++ __Permisos del dispositivo__
+  - android.permission.INTERNET
+  - android.permission.ACCESS_FINE_LOCATION
+  - android.permission.ACCESS_COARSE_LOCATION
+  - android.permission.CHANGE_NETWORK_STATE
+  - android.permission.ACCESS_NETWORK_STATE
+  - android.permission.ACCESS_LOCATION_EXTRA_COMMANDS
+  - android.permission.CAMERA
+  - android.permission.CHANGE_WIFI_STATE
+  - android.permission.ACCESS_WIFI_STATE
+  - android.permission.READ_EXTERNAL_STORAGE
+  - android.permission.WRITE_EXTERNAL_STORAGE
+  - android.permission.READ_PHONE_STATE
+  
++ __Módulos (Activities)__
