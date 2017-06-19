@@ -3,6 +3,7 @@
 ## Índice - Summary 
 
 [Plataforma de desarrollo](#platform)
+
 [Aplicación GISRED](#internal-ref)
 
 ## Plataforma de desarrollo {#platform}
