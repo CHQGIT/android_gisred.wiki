@@ -1,21 +1,27 @@
-# GISRED Android
-## Plataforma de desarrollo
+# GISRED Android Wiki
+
+## Índice - Summary 
+
+[Plataforma de desarrollo](#platform)
+[Aplicación GISRED](#internal-ref)
+
+## Plataforma de desarrollo {#platform}
 ***
 
 _En ésta sección se listan las versiones y las librerías usadas en la plataforma de desarrollo que se utilizaron para la creación y codificación del proyecto._
 
-+ __Android Studio__
++ __Android Studio__ {#androidstudio}
   - version: 2.2.1
   - sdk version: 24
   - tools version: 24.0.3
   
-+ __Package Information__
++ __Package Information__ {#infopackage}
   - package name: cl.gisred.android
   - minimun sdk: 18
   - version code: 24
   - version name: 1.2.0
 
-+ __Libraries and Dependencies__
++ __Libraries and Dependencies__ {#libraries}
   - com.android.support:appcompat-v7:24.2.1
   - com.android.support:cardview-v7:24.2.1
   - com.android.support:design:24.2.1
@@ -25,12 +31,12 @@ _En ésta sección se listan las versiones y las librerías usadas en la platafo
   - /libs/customviews.jar
   - https://esri.bintray.com/arcgis
   
-## Aplicación GISRED
+## Aplicación GISRED [[my internal link|internal-ref]]
 ***
 
 _En ésta sección se listan los permisos necesarios para ejecución en android, y se describen los módulos disponibles en el aplicativo._
 
-+ __Permisos del dispositivo__
++ __Permisos del dispositivo__ {#permission}
   - android.permission.INTERNET
   - android.permission.ACCESS_FINE_LOCATION
   - android.permission.ACCESS_COARSE_LOCATION
@@ -44,4 +50,4 @@ _En ésta sección se listan los permisos necesarios para ejecución en android,
   - android.permission.WRITE_EXTERNAL_STORAGE
   - android.permission.READ_PHONE_STATE
   
-+ __Módulos (Activities)__
++ __Módulos (Activities)__ {#activities}
