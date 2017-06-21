@@ -4,7 +4,7 @@
 
 [Plataforma de desarrollo](#plataforma)
 
-[Aplicación GISRED](#internal-ref)
+[Aplicación GISRED](#index)
 
 ## [[Plataforma de desarrollo|#plataforma]] {#platform}
 ***
@@ -32,7 +32,7 @@ _En ésta sección se listan las versiones y las librerías usadas en la platafo
   - /libs/customviews.jar
   - https://esri.bintray.com/arcgis
   
-## Aplicación GISRED [[my internal link|internal-ref]]
+## Aplicación GISRED [[my internal link|index]]
 ***
 
 _En ésta sección se listan los permisos necesarios para ejecución en android, y se describen los módulos disponibles en el aplicativo._
