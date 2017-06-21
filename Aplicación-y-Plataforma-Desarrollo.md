@@ -6,7 +6,7 @@
 
 [Aplicación GISRED](#internal-ref)
 
-## [Plataforma de desarrollo|#plataforma] {#platform}
+## [[Plataforma de desarrollo|#plataforma]] {#platform}
 ***
 
 _En ésta sección se listan las versiones y las librerías usadas en la plataforma de desarrollo que se utilizaron para la creación y codificación del proyecto._
