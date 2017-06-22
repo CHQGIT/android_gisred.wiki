@@ -54,7 +54,7 @@ _En ésta sección se listan los permisos necesarios para ejecución en android,
 + __Módulos (Activities)__
   - Splash
     - Pantalla de inicio del aplicativo GISRED
-  -Login
+  - Login
     - Pantalla de inicio de sesión
 
 
