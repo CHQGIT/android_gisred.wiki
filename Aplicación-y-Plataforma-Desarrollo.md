@@ -54,9 +54,13 @@ _En ésta sección se listan los permisos necesarios para ejecución en android,
   - android.permission.READ_PHONE_STATE
   
 + __Módulos (Activities)__
-  - Splash
-    - Pantalla de inicio del aplicativo GISRED
-  - Login
-    - Pantalla de inicio de sesión
+  - SplashActivity
+    - Pantalla de inicio del aplicativo GISRED, recupera las credenciales guardadas en el dispositivo, y carga los permisos y accesos para usar módulos y widgets del sistema.
+  - LoginActivity
+    - Pantalla de inicio de sesión, pide y guarda las credenciales de usuario del dispositivo, además carga los permisos y accesos para usar módulos y widgets del sistema.
+  - EmpActivity
+    - Pantalla de menú de selección de empresa, la cual dependiendo los permisos y accesos cargados, muestra las diferentes opciones del usuario para operar sobre una empresa o filial.
+  - MainActivity
+    - Pantalla de menú de módulos disponibles para el usuario, los cuales dependen de la empresa seleccionada, los permisos y accesos cargados.
 
 
