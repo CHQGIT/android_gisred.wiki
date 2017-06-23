@@ -2,7 +2,7 @@
 
 ## Índice - Summary 
 
-[Plataforma de desarrollo]
+[[Plataforma de desarrollo]]
 
 [Aplicación GISRED]
 
