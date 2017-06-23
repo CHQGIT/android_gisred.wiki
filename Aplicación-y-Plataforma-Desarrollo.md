@@ -2,7 +2,7 @@
 
 ## Índice - Summary 
 
-[\#Plataforma de desarrollo](https://github.com/CHQGIT/android_gisred/wiki/Aplicacion-y-Plataforma-Desarrollo#Aplicacion) 
+[[Plataforma de desarrollo|https://github.com/CHQGIT/android_gisred/wiki/Aplicación-y-Plataforma-Desarrollo/]] 
 
 [Aplicación GISRED]
 
