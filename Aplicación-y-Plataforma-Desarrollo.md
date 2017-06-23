@@ -2,11 +2,11 @@
 
 ## Índice - Summary 
 
-[[Plataforma de desarrollo]]
+[[Plataforma de desarrollo|plataforma]]
 
 [Aplicación GISRED]
 
-## Plataforma de desarrollo
+## Plataforma de desarrollo {#plataforma}
 ***
 
 _En ésta sección se listan las versiones y las librerías usadas en la plataforma de desarrollo que se utilizaron para la creación y codificación del proyecto._
