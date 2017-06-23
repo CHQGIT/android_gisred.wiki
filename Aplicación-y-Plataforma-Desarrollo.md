@@ -4,7 +4,7 @@
 
 [[Plataforma de desarrollo|https://github.com/CHQGIT/android_gisred/wiki/Aplicación-y-Plataforma-Desarrollo#plataforma-de-desarrollo]] 
 
-[[Aplicacion|https://github.com/CHQGIT/android_gisred/wiki/Aplicación-y-Plataforma-Desarrollo#aplicacion]] 
+[[Aplicacion GISRED|https://github.com/CHQGIT/android_gisred/wiki/Aplicación-y-Plataforma-Desarrollo#aplicacion-gisred]] 
 
 
 
@@ -34,7 +34,7 @@ _En ésta sección se listan las versiones y las librerías usadas en la platafo
   - /libs/customviews.jar
   - https://esri.bintray.com/arcgis
   
-## Aplicacion
+## Aplicacion GISRED
 ***
 
 _En ésta sección se listan los permisos necesarios para ejecución en android, y se describen los módulos disponibles en el aplicativo._
