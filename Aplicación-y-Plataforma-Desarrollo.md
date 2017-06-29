@@ -72,5 +72,6 @@ _En ésta sección se listan los permisos necesarios para ejecución en android,
   - StandardActivity
     - Pantalla de uso del módulo Standard, en el cuál el usuario puede ver y consultar las capas de información en un mapa dinámico, puede ver datos clientes, postes, direcciones, alimentadores, redes, subestaciones, etc. Cuenta con una opción de búsqueda, de visualización de mapas, y de capas. Opcionalmente, permite la localización mediante GPS, ver datos en pantalla flotante y una opción de enrutamiento para saber donde y como dirigirse de acuerdo al punto consultado. Éste módulo es la base de los otros módulos mas avanzados.
   - MapsActivity
-    - Pantalla de uso del módulo Ingreso Clientes, en el cual
+    - Pantalla de uso del módulo Ingreso Clientes, en el cuál el usuario puede agregar nuevos clientes, postes y direcciones al sistema, dependiendo de los privilegios de acceso dados por la administración del sistema. el módulo también cuenta con el módulo Standard y es base de otros módulos mas complejos.
+  - 
 
