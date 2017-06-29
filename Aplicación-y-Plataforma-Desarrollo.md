@@ -61,9 +61,16 @@ _En ésta sección se listan los permisos necesarios para ejecución en android,
   - EmpActivity
     - Pantalla de menú de selección de empresa, la cual dependiendo los permisos y accesos cargados, muestra las diferentes opciones del usuario para operar sobre una empresa o filial.
   - MainActivity
-    - Pantalla de menú de módulos disponibles para el usuario, los cuales dependen de la empresa seleccionada, los permisos y accesos cargados.
+    - Pantalla de menú de módulos disponibles para el usuario, los cuales dependen de la empresa seleccionada, los permisos y accesos cargados. Los módulos disponibles son:
+      - Standard
+      - Ingreso Clientes
+      - Protocolo Inspeccion
+      - Lectores
+      - Interrupciones
+      - Telemedida
+      - Alumbrado Publico
   - StandardActivity
     - Pantalla de uso del módulo Standard, en el cuál el usuario puede ver y consultar las capas de información en un mapa dinámico, puede ver datos clientes, postes, direcciones, alimentadores, redes, subestaciones, etc. Cuenta con una opción de búsqueda, de visualización de mapas, y de capas. Opcionalmente, permite la localización mediante GPS, ver datos en pantalla flotante y una opción de enrutamiento para saber donde y como dirigirse de acuerdo al punto consultado. Éste módulo es la base de los otros módulos mas avanzados.
   - MapsActivity
-    - Pantalla
+    - Pantalla de uso del módulo Ingreso Clientes, en el cual
 
